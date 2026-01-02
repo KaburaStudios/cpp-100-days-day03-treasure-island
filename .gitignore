@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.pdb
+*.obj
+*.ilk
+*.tlog
+*.idb
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
